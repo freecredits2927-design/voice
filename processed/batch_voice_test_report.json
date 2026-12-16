@@ -1,0 +1,68 @@
+[
+  {
+    "test": "A_hindi",
+    "status": "success",
+    "display_text": "नमस्ते! मेरा नाम आशि है। आज मैं आपकी मदद करने के लिए तैयार हूँ।",
+    "speech_text": "नमस्ते! मेरा नाम आशि है। आज मैं आपकी मदद करने के लिए तैयार हूँ।",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_A_hindi.wav",
+    "duration_seconds": 6.84,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 41.09
+  },
+  {
+    "test": "B_hinglish",
+    "status": "success",
+    "display_text": "नमस्ते! मैं आशि हूँ। I can help you write code, debug errors, and build applications.",
+    "speech_text": "नमस्ते! मैं आशि हूँ। I can help you write code, debug errors, and build applications.",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_B_hinglish.wav",
+    "duration_seconds": 6.56,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 27.61
+  },
+  {
+    "test": "C_technical",
+    "status": "success",
+    "display_text": "Python में API का उपयोग करके हम अपने application को database से connect कर सकते हैं।",
+    "speech_text": "Python में ए-पी-आई का उपयोग करके हम अपने application को database से connect कर सकते हैं।",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_C_technical.wav",
+    "duration_seconds": 6.68,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 30.26
+  },
+  {
+    "test": "D_numbers",
+    "status": "success",
+    "display_text": "आपकी meeting सुबह 10 बजकर 30 मिनट पर है। आज तारीख 24 अक्टूबर 2026 है।",
+    "speech_text": "आपकी meeting सुबह 10 बजकर 30 मिनट पर है। आज तारीख 24 अक्टूबर 2026 है।",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_D_numbers.wav",
+    "duration_seconds": 7.04,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 30.94
+  },
+  {
+    "test": "E_long_speech",
+    "status": "success",
+    "display_text": "नमस्ते! मैं आशि हूँ, आपकी AI assistant। मेरा उद्देश्य आपके काम को आसान बनाना है। आप मुझसे programming, technology, पढ़ाई और नए ideas के बारे में पूछ सकते हैं। मैं आपके सवालों को समझने और सरल भाषा में जवाब देने की कोशिश करूँगी।",
+    "speech_text": "नमस्ते! मैं आशि हूँ, आपकी ए-आई assistant। मेरा उद्देश्य आपके काम को आसान बनाना है। आप मुझसे programming, technology, पढ़ाई और नए ideas के बारे में पूछ सकते हैं। मैं आपके सवालों को समझने और सरल भाषा में जवाब देने की कोशिश करूँगी।",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_E_long_speech.wav",
+    "duration_seconds": 16.76,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 92.7
+  },
+  {
+    "test": "F_conversation",
+    "status": "success",
+    "display_text": "अरे वाह! यह तो बहुत अच्छा विचार है। क्या आप चाहेंगे कि हम इसे अभी बनाना शुरू करें? चिंता मत कीजिए, मैं आपकी मदद करूँगी।",
+    "speech_text": "अरे वाह! यह तो बहुत अच्छा विचार है। क्या आप चाहेंगे कि हम इसे अभी बनाना शुरू करें? चिंता मत कीजिए, मैं आपकी मदद करूँगी।",
+    "output": "C:\\Users\\Kartik Shau\\AashiVoiceLab\\processed\\batch_F_conversation.wav",
+    "duration_seconds": 9.0,
+    "sample_rate": 24000,
+    "channels": 1,
+    "generation_seconds": 41.61
+  }
+]
